@@ -1,0 +1,21 @@
+{
+  "name": "frontend-design",
+  "version": "1.0.0",
+  "description": "Design system skill for WordPress plugin admin UIs built with React + Tailwind CSS + shadcn/ui. Provides UI conventions, component patterns, color tokens, feedback rules, and CSS scoping guidelines for WP admin panels.",
+  "author": {
+    "name": "Swift Plugins",
+    "url": "https://swiftplugins.pro"
+  },
+  "repository": "https://github.com/claude-plugins-official/frontend-design",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "design-system",
+    "shadcn",
+    "tailwind",
+    "react",
+    "wordpress",
+    "admin-ui",
+    "ui-guide"
+  ]
+}
